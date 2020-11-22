@@ -25,3 +25,5 @@ Host your_key_file_name
   User github-username
   IdentityFile ~/.ssh/your_key_file_name
 ```
+
+Finally, I read somewhere in the github documentation that it mattered if you inital checkout was by ssh or https.  It turns out in practice that was not the case, as long as I set up .git/config correctly, I could use ssh for a respositoiry started under https access.
