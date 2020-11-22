@@ -1,7 +1,5 @@
 So this is a concept in git I found a little harder to grok than in SVN, for whatever reason.  I have put here a session where I created a branch worked with it, merged someone's pull request, worked on another branch, resolved a conflict, and brought it all together into master, with the output, to remind myself of how the pointers are changed when one works with branches.  
 
-A little teste
-
 I also like this model of using branches to do development, and am trying out that concept:  https://nvie.com/posts/a-successful-git-branching-model/
 
 ### making a feature branch, working with it, merging back to master
