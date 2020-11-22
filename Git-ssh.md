@@ -11,17 +11,17 @@ You must have cloned the repository from github using the ssh url to use ssh aut
 * `git clone git@github.com:github-username/repository_link local_directory`
 
 In each of you local project directories, your .git/config file should include the sshCommand under [core] like this:
-`sshCommand = ssh -i ~/.ssh/your_key_file_name" to .git/config for MartiniStuff.usgs.wiki`
+`sshCommand = ssh -i ~/.ssh/your_key_file_name" to .git/config for your_directory`
 
 And in your ssh config, make sure it points to the right keys for the right things:
 ```
-Host github_mmartini-noaa-ed25519
+Host your_key_file_name
   HostName github.com
-  User mmartini-noaa
-  IdentityFile ~/.ssh/github_mmartini-noaa-ed25519
+  User github-username
+  IdentityFile ~/.ssh/your_key_file_name
   
-Host github_mmartini-usgs-ed25519
+Host your_key_file_name
   HostName github.com
-  User mmartini-usgs
-  IdentityFile ~/.ssh/github_mmartini-usgs-ed25519
+  User github-username
+  IdentityFile ~/.ssh/your_key_file_name
 ```
