@@ -2,8 +2,6 @@ This is a page of miscellaneous little things that have helped me help myself.
 
 There is always, of course, the canonical documentation online, that you can get to via github, or readthedocs.io, or pydata.org, and it can vary by package exactly where to look.  So often it's convenient to get information right where you are working.
 
-test change
-
 ### General information about a package
 
 You are in jupyter-notebook and you want to figure out what something is, the methods it has, and the syntax, try these:
