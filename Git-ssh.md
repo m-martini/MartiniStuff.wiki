@@ -27,3 +27,20 @@ Host your_key_file_name
 ```
 
 Finally, I read somewhere in the github documentation that it mattered if you inital checkout was by ssh or https.  It turns out in practice that was not the case, as long as I set up .git/config correctly, I could use ssh for a respositoiry started under https access.
+
+This variety is a little cleaner:
+
+```
+Host github.com
+	IdentityFile ~/.ssh/a_specific_key_file
+	
+Host github.com *.github.com
+    User           git
+    Hostname       github.com
+    IdentitiesOnly yes
+```
+
+References:
+* Testing your setup:  https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/testing-your-ssh-connection
+* Managing multiple keys:  https://stackoverflow.com/questions/2419566/best-way-to-use-multiple-ssh-private-keys-on-one-client
+* More canonical on multiple keys:  https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/
