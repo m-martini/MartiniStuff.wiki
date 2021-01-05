@@ -1,3 +1,7 @@
+Trying to decide which plotting package to use?  Likely you have been steered to matplot lib, especially if you have come to python from MATLAB.  This is a nice overview of what's out there:  https://opensource.com/article/20/4/plot-data-python
+
+### matplotlib reminders
+
 Matplotlib API for axes:  https://matplotlib.org/api/axes_api.html
 
 Here is my current favorite matplotlib plot setup, a code fragment reminder for now:
