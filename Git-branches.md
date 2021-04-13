@@ -545,3 +545,4 @@ My takeaway is that the squash only works if you don't have too many commits, an
 * updating a fork right on github using pull requests https://rick.cogley.info/post/update-your-forked-repository-directly-on-github/
 * And for when you say oh ----!: https://ohshitgit.com/
 * Setting the editor for git:  https://help.github.com/en/github/using-git/associating-text-editors-with-git
+* using git stash to save changes when updating or moving between tasks:  https://opensource.com/article/21/4/git-stash
