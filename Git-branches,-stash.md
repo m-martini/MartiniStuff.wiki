@@ -546,3 +546,4 @@ My takeaway is that the squash only works if you don't have too many commits, an
 * And for when you say oh ----!: https://ohshitgit.com/
 * Setting the editor for git:  https://help.github.com/en/github/using-git/associating-text-editors-with-git
 * using git stash to save changes when updating or moving between tasks:  https://opensource.com/article/21/4/git-stash
+* how to fix a merge conflict https://opensource.com/article/20/4/git-merge-conflict
