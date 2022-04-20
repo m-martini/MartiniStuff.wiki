@@ -225,4 +225,4 @@ References and other sources:
 * Talk Python to me on the Anaconda Distribution:  https://talkpython.fm/episodes/show/198/catching-up-with-the-anaconda-distribution
 * How to push safely - excellent https://opensource.com/article/22/4/git-push
 
-Written by Marinna Martini https://github.com/mmartini-usgs
+Written by Marinna Martini of this github account and https://github.com/mmartini-usgs and https://github.com/MMartini1
