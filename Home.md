@@ -223,5 +223,6 @@ back to Python Topic page https://cmgsoft.repositoryhosting.com/trac/cmgsoft_m-c
 References and other sources:
 * Eric Firing's Data Analysis Class pages:  https://currents.soest.hawaii.edu/ocn_data_analysis/index.html
 * Talk Python to me on the Anaconda Distribution:  https://talkpython.fm/episodes/show/198/catching-up-with-the-anaconda-distribution
+* How to push safely - excellent https://opensource.com/article/22/4/git-push
 
 Written by Marinna Martini https://github.com/mmartini-usgs
