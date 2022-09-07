@@ -44,3 +44,4 @@ References:
 * Testing your setup:  https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/testing-your-ssh-connection
 * Managing multiple keys:  https://stackoverflow.com/questions/2419566/best-way-to-use-multiple-ssh-private-keys-on-one-client
 * More canonical on multiple keys:  https://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/
+* https://github.com/TGillispie/ssh-basics-and-more
