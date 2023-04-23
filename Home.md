@@ -97,6 +97,13 @@ USGS folks, we have a naming convention going over on github, your first initial
 
 Github can't handle large files.  See the sidebar on Git LFS (https://github.com/mmartini-usgs/MartiniStuff/wiki/Git-LFS) for notes.
 
+Oh and I started some project that I now want to put up on github, how do I do that?  I couldn't remember if I was to start at the local directory or start making the repo at github.
+* start with `git init` where you have your project.  
+* `git add` to add your files
+* Think about git ignore (go to the web page)
+* Then go to github and create the repo.
+* go to https://kbroman.org/github_tutorial/pages/init.html to read the rest.
+
 Finally -- python!
 
 ## Learning python 
