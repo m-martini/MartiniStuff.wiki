@@ -9,7 +9,16 @@ Using a numerical index to set or get a value in a row in a DataFrame:<br>
 <br> unpacking it:   `dataframe.columns.get_loc('the_column_name')` returns the column count for the location of the column `the_column_name`, and the iloc simply wants the row, column location to look up.   Note that there is no analogous methodology 'dataframe.rows.get_loc'!  You have to use an index.
 
 ### referencing items in the DataFrame using an index
-The brillian thing about Pandas is that an index can be - anything!
+The brilliant thing about Pandas is that an index can be - anything!
 #### by index
 `dataframe.index[0]` will return the value of the index of the first row, if this is a time series it will be a Timestamp object
 
+#### plotting a specific range based on data
+```
+p = data4plot[data4plot['date']>pd.Timestamp(year=2010,month=1,day=1)].hvplot(legend="top_left",)
+p.opts(height=500, width=1000, ylabel="Monthly Income")
+```
+
+#### getting a specific range
+* get the index pf the rows that are applicable
+`rows = data.loc[(data['date'] >= date1) & (data['date'] <= date2)]`
