@@ -2,6 +2,15 @@ Here I collect some of the idiosyncrasies to know about using xarray
 
 xarray inherits **a lot** of methods from Pandas.  But not everything!  This little fact constantly trips me up.  However, if you can't find information in the xarray documentation, try the Pandas docs (https://pandas.pydata.org/docs/index.html).
 
+Slicing, dicing and reducing, syntax I keep forgetting:
+```
+# da is a data array taken from a dataset
+da = xr_data['dist']
+da = da.where(da<4)
+da = da.where(da>1)
+da = da.sel(datetime=slice(start_pdtimestamp, end_pdtimestamp))
+```
+
 `ds.P_1ac` is the same as `ds['P_1ac']` and the latter is more useful as it avoids hard coding of variable names.
 
 The syntax varies between the netCDF4, xarray and other packages: (`nc['varname'][:] != ds.val.values` and don't forget it!)
