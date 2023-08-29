@@ -173,6 +173,10 @@ E:/data/Matanzas/11109_Vec5086Blue
 ```
 see the difference?
 
+To list and check directories, this is handy to remember:
+`list_subfolders_with_paths = [f.path for f in os.scandir(path) if f.is_dir()]`
+from:  https://stackoverflow.com/questions/800197/how-to-get-all-of-the-immediate-subdirectories-in-python
+
 ## xarray 
 
 Xarray is powerful.  It can average 3 million samples of data in less than 3 minutes without iteration.  It expects well mannered data though.  This is where I have had trouble.  Take the time to understand python and netcdf data files before you prepare data for it.  Most of the online tutorials are using data that is already clean and well mannered, so if you are using raw data you are preparing from scratch, you need to be patient.  Some good tutorials are:
