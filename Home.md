@@ -75,8 +75,12 @@ Git is essential to coding in modern world, especially in the science world.  It
 Here is where to get it:  https://git-scm.com/
 With Git comes Git bash, a LINUX bash shell, so now you have LINUX on your windows box, too!
 I work on windows, so I like Tortoise Git https://tortoisegit.org/ which has some very helpful explanations in its help files.  
+First time setup on a machine, if `git config` and `fit config --list --show-origin` show nothing, then add your identification: 
+- `git config --global user.name "John Doe"`
+- `git config --global user.email johndoe@example.com`
 
 Learn git basics here: 
+- https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 - https://matthew-brett.github.io/curious-git/
 - https://docs.scipy.org/doc/numpy/dev/gitwash/development_setup.html
 - https://www.codecademy.com/learn/learn-git,  
