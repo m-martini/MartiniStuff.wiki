@@ -24,7 +24,7 @@ How to use pip (yes, pip, sometimes it will be pip and not conda) to install som
 
 The reason we like conda is because it is a monitored sand box for you to work in.  The reason we like the IOOS environment is that people are behind the scenes checking for package compatibility and fixing issues.  Pip has to recompile the package locally - functionality is not guaranteed.
 
-Here's the API listing:  https://conda.io/docs/commands.html#conda-environment-commands
+Here's the API listing:  https://docs.conda.io/projects/conda/en/stable/commands/env/index.html
 
 Here's what's going on under the hood:  https://github.com/mmartini-usgs/MartiniStuff/wiki/Environment-management-nuts-and-bolts
 
