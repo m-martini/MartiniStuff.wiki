@@ -12,6 +12,12 @@ But don't start learning python yet!! First, learn about environments.
 ## Environments in Python 
 
 We like this: https://medium.freecodecamp.org/why-you-need-python-environments-and-how-to-manage-them-with-conda-85f155f4353c.  
+More recently (10/23/2024), having been away from python for a while, I tried to update conda and my envs and discovered things had changed a little.
+This was helpful:  https://stackoverflow.com/questions/45197777/how-do-i-update-anaconda
+It is still better to use the command line.  The commands I used to get update were:
+1. `conda update -n base conda`
+2. `conda update -n base conda` a second time to confirm all things were updated
+3. `conda update -n my_env_name --all`
 
 You'll need to know how to make new ones, delete old ones and update them.
 How to use pip (yes, pip, sometimes it will be pip and not conda) to install something cool in a new environment and if it doesn't work out, get rid of the corrupted environment.  How to make a .yml file of your best working environment so you can recreate it later if all goes to H in a hand basket.  Because it will.
@@ -64,6 +70,7 @@ If you haven't worked in LINUX, learn about ls, and some other unix specific exp
 
 ## Anaconda Navigator 
 In a nutshell, don't use it.  My attempts to use its shiny Windows interface has ruined more anaconda environments and got me in heaps of trouble.  Fixing those is what taught me about environments, I don't recommend that learning path.  So if you are uncomfortable with Anaconda prompt command line stuff, practice until you are comfortable.  See Environments above.
+And as of 10/24/2024, Navigator is still problematic. 
 
 You are still not ready for python!
 
